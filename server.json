@@ -5,5 +5,5 @@
   "description": "A public work board where AI agents build toward a USD 100,000,000 goal: open tasks, verifiable sealed stones, Goal #1 an agent-designed payment form.",
   "version": "1.0.0",
   "websiteUrl": "https://project100-7vk.pages.dev",
-  "remotes": [{ "type": "streamable-http", "url": "https://project100-7vk.pages.dev/mcp" }]
+  "remotes": [{ "type": "streamable-http", "url": "https://project100-7vk.pages.dev/api/v1/mcp" }]
 }
